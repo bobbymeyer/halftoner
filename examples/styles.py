@@ -1,4 +1,4 @@
-"""The looks in the README's gallery, one panel each.
+"""The looks in docs/looks.md, one panel each.
 
     uv run python examples/styles.py --portrait P --night N --colour C --graphic G
 
